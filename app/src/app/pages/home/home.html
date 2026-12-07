@@ -1,104 +1,116 @@
-<div class="slides-wrapper">
-  <section class="section section-1">
-    <div class="section-content">
-      <div class="section-inner">
-        <div class="card text-center profile-card" #profileCard>
-          <div class="card-body profile-content">
-            <img
+<div class="home">
+  <div class="glow glow-a"></div>
+  <div class="glow glow-b"></div>
 
-              #profileImg
-              src="https://firebasestorage.googleapis.com/v0/b/nicefer-app.firebasestorage.app/o/tmp%2Fphoto-fer-villatoro-me.png?alt=media&token=69215c2b-3c48-4c17-80b3-970e2c31db51"
-              class="img-fluid profile-img rounded-pill"
-              alt="Alejandro Villatoro">
-        
-            <div class="profile-info">
-              <h2 class="card-title fw-bold shimmer-effect">
-                Alejandro Villatoro
-              </h2>
-        
-              <h6 class="card-text">
-                Ingeniero en Software
-              </h6>
-            </div>
-            <a href="mailto:fer@villatoro.me" class="btn btn-warning rounded-pill mt-3">
-              Contactar
-            </a>
+  <main>
+    <!-- 1 · Portada -->
+    <section class="screen text-center">
+      <div class="container py-5">
+        <div class="d-flex flex-column align-items-center gap-4">
+          <div class="portrait-wrap hero-in">
+            <img
+              class="portrait"
+              alt="Alejandro Villatoro"
+              src="https://firebasestorage.googleapis.com/v0/b/nicefer-app.firebasestorage.app/o/tmp%2Fphoto-fer-villatoro-me.png?alt=media&token=69215c2b-3c48-4c17-80b3-970e2c31db51">
           </div>
-        
-          <div class="text-gray fst-italic mt-5" style="font-size: 14px;">Para más información, continúa bajando</div>
-          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-down" viewBox="0 0 16 16">
-  <path fill-rule="evenodd" d="M8 1a.5.5 0 0 1 .5.5v11.793l3.146-3.147a.5.5 0 0 1 .708.708l-4 4a.5.5 0 0 1-.708 0l-4-4a.5.5 0 0 1 .708-.708L7.5 13.293V1.5A.5.5 0 0 1 8 1"/>
-</svg>
+          <div class="eyebrow hero-in mt-3">Ingeniero en Software</div>
+          <h1 class="display name shimmer hero-in m-0">Alejandro Villatoro</h1>
+          <p class="muted hero-in m-0 tagline">El éxito llega sirviendo sin interés.</p>
+          <div class="d-flex flex-wrap justify-content-center gap-2 hero-in mt-2">
+            <a href="mailto:fer@villatoro.me" class="btn btn-gold">Contactar</a>
+            <a href="#sobre-mi" class="btn btn-ghost" (click)="scrollToAbout($event)">Conóceme</a>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
-  <section class="section section-2">
-    <div class="section-content">
-      <div class="section-inner">
-        <h1 class="text-warning fw-bold">Sin límites</h1>
-        <p>
-          Apasionado por el desarrollo de software, perseverante, optimista y orientado a la excelencia.
-        </p>
-        <p>
-          Disfruto la música, la sinceridad, la lealtad, leer libros y lo natural, así como los momentos de tranquilidad y reflexión en soledad.
-        </p>
-      </div>
-    </div>
-  </section>
-  <section class="section section-3">
-    <div class="section-content">
-      <div class="section-inner">
-        <h1 class="text-warning fw-bold">Fundó</h1>
-        <a href="https://nicefer.org/?utm_source=villatoro.me" target="_blank">
-          <img style="width: 170px;" src="https://api.nicefer.com/cdn/org/static/img/logo/logo-light.png" alt="" />
-        </a>
-        <p>Una organización sin fines de lucro estadounidense</p>
-      </div>
-    </div>
-  </section>
-  <section class="section section-4">
-    <div class="section-content">
-      <div class="section-inner">
-        <h1 class="text-warning fw-bold">Creó</h1>
-        <a href="https://nicefer.com/?utm_source=villatoro.me" target="_blank">
-          <img style="width: 150px;" src="https://nicefer.com/img/logo/logo-dark.png" alt="" />
-        </a>
-        <p>Un emprendimiento que nace para unir fronteras</p>
-      </div>
-    </div>
-  </section>
+      <div class="scroll-cue" aria-hidden="true"></div>
+    </section>
 
-  <section class="section section-5">
-    <div class="section-content">
-      <div class="section-inner">
-        <div class="card text-center profile-card">
-          <div class="card-body profile-content">
-            <img
-              src="https://firebasestorage.googleapis.com/v0/b/nicefer-app.firebasestorage.app/o/tmp%2Fphoto-fer-villatoro-me.png?alt=media&token=69215c2b-3c48-4c17-80b3-970e2c31db51"
-              class="image img-fluid profile-img rounded-pill"
-              alt="Alejandro Villatoro">
-        
-            <div class="profile-info">
-              <h2 class="card-title fw-bold shimmer-effect">
-                Alejandro Villatoro
-              </h2>
-        
-              <h6 class="card-text">
-                Ingeniero en Software
-              </h6>
-            </div>
-            <a href="mailto:fer@villatoro.me" class="btn btn-warning rounded-pill mt-3">
-              Contactar
-            </a>
+    <!-- 2 · Filosofía -->
+    <section id="sobre-mi" class="screen">
+      <div class="container py-5">
+        <div class="eyebrow mb-3 reveal">Filosofía</div>
+        <h2 class="display manifesto-title mb-5" aria-label="Sin límites">Sin límites</h2>
+        <div class="row g-5">
+          <div class="col-md-6">
+            <p class="lead-xl split m-0">Apasionado por el desarrollo de software, perseverante, optimista y orientado a la excelencia.</p>
           </div>
-        
+          <div class="col-md-6">
+            <p class="lead-xl split m-0">Disfruto la música, la sinceridad, la lealtad, leer libros y lo natural, así como los momentos de tranquilidad y reflexión en soledad.</p>
+          </div>
         </div>
       </div>
+    </section>
+
+    <!-- 3 · Proyectos -->
+    <section class="screen">
+      <div class="container py-5">
+        <div class="eyebrow mb-4 reveal">Lo que he construido</div>
+        <div class="row g-4">
+          <div class="col-lg-6 reveal">
+            <a class="work" href="https://nicefer.org/?utm_source=villatoro.me" target="_blank" rel="noopener">
+              <div class="d-flex justify-content-between align-items-start mb-5">
+                <h3 class="display work-verb m-0">Fundó</h3>
+                <span class="work-arrow" aria-hidden="true">→</span>
+              </div>
+              <img class="work-logo mb-4" src="https://api.nicefer.com/cdn/org/static/img/logo/logo-light.png" alt="Nicefer Org">
+              <p class="muted fs-5 m-0">Una organización sin fines de lucro estadounidense.</p>
+            </a>
+          </div>
+          <div class="col-lg-6 reveal">
+            <a class="work" href="https://nicefer.com/?utm_source=villatoro.me" target="_blank" rel="noopener">
+              <div class="d-flex justify-content-between align-items-start mb-5">
+                <h3 class="display work-verb m-0">Creó</h3>
+                <span class="work-arrow" aria-hidden="true">→</span>
+              </div>
+              <img class="work-logo mb-4" src="https://nicefer.com/img/logo/logo-dark.png" alt="Nicefer">
+              <p class="muted fs-5 m-0">Un emprendimiento que nace para unir fronteras.</p>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 · Contacto -->
+    <section class="screen text-center">
+      <div class="container py-5">
+        <div class="eyebrow mb-4 reveal">Contacto</div>
+        <h2 class="display closing-title mb-4 reveal">Hablemos.</h2>
+        <a class="mail fs-3 reveal d-inline-block" href="mailto:fer@villatoro.me">fer@villatoro.me</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="text-center muted small">Alejandro Villatoro © 2026</footer>
+
+  <!-- Video de YouTube: debe verse mientras suena la canción -->
+  <div class="yt-panel" [class.open]="playing()">
+    <div #ytHost></div>
+  </div>
+
+  <!-- Reproductor flotante -->
+  <div class="player" [class.playing]="playing()">
+    <button
+      class="player-btn"
+      type="button"
+      (click)="toggleSong()"
+      [attr.aria-label]="playing() ? 'Pausar mi canción favorita' : 'Reproducir mi canción favorita'">
+      <svg class="player-ring" viewBox="0 0 56 56">
+        <circle cx="28" cy="28" r="26" [style.stroke-dashoffset]="ringOffset()" />
+      </svg>
+      <svg class="icon-play" width="18" height="18" viewBox="0 0 16 16" fill="currentColor">
+        <path d="M4 2.5v11a.5.5 0 0 0 .77.42l8.5-5.5a.5.5 0 0 0 0-.84l-8.5-5.5A.5.5 0 0 0 4 2.5" />
+      </svg>
+      <svg class="icon-pause" width="18" height="18" viewBox="0 0 16 16" fill="currentColor">
+        <path d="M4 2h3v12H4zm5 0h3v12H9z" />
+      </svg>
+    </button>
+    <div class="player-meta">
+      <div class="player-title">Aleluya</div>
+      <div class="player-sub">
+        Miel San Marcos ·
+        <a [href]="songUrl" target="_blank" rel="noopener">YouTube Music ↗</a>
+      </div>
     </div>
-  </section>
+    <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  </div>
 </div>
-
-<!-- <footer class="text-center py-4" style="text-shadow: black 2px 2px 8px;">
-  Alejandro Villatoro (c) 2026
-</footer> -->
